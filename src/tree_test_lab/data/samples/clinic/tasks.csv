@@ -1,0 +1,7 @@
+task,prompt,correct
+T1,Find out what your blood test showed,2.1
+T2,Get more of a medicine you already take,3.2
+T3,Move your appointment to next week,1.2
+T4,See what your insurance covers,4.2
+T5,Ask your doctor a question,5.1
+T6,Let a family member see your information,7.2

@@ -1,0 +1,26 @@
+id,parent,label
+1,,Appointments
+1.1,1,Book a Visit
+1.2,1,Cancel or Reschedule
+1.3,1,Telehealth Visits
+2,,Test Results
+2.1,2,Lab Results
+2.2,2,Imaging Reports
+3,,Medications
+3.1,3,Current Prescriptions
+3.2,3,Request a Refill
+3.3,3,Pharmacy Locations
+4,,Billing
+4.1,4,Pay a Bill
+4.2,4,Insurance Details
+4.3,4,Payment Plans
+5,,Messages
+5.1,5,Message My Doctor
+5.2,5,Care Team Directory
+6,,Health Records
+6.1,6,Immunizations
+6.2,6,Visit Summaries
+6.3,6,Share Records
+7,,Account Settings
+7.1,7,Update Contact Info
+7.2,7,Proxy Access
