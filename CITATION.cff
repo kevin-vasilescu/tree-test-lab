@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "tree-test-lab"
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/kevin-vasilescu/tree-test-lab"
+authors:
+  - family-names: Vasilescu
+    given-names: Kevin
+abstract: "Analyze tree tests: task success, directness, first clicks, popular wrong destinations and dead-end branches."
